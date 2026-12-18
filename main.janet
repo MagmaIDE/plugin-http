@@ -206,3 +206,5 @@
       (http-output/write (string "→ GET " url "\n"))
       (def id (net/http-get url))
       (await-response id url))))
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
